@@ -9,7 +9,7 @@ It runs completely locally and provides tools like:
 
 No files are uploaded anywhere. Everything runs on your machine.
 
----
+
 
 # Project Architecture
 
@@ -18,7 +18,7 @@ The project has two main parts:
 * `electron/` → Electron main process
 * `renderer/` → React frontend
 
----
+
 
 # Prerequisites
 
@@ -34,7 +34,7 @@ node -v
 npm -v
 ```
 
----
+
 
 # Clone the Repository
 
@@ -43,7 +43,7 @@ git clone https://github.com/loopingdhanush/localpdf.git
 cd localpdf
 ```
 
----
+
 
 # Install Dependencies
 
@@ -60,13 +60,13 @@ cd renderer
 npm install
 ```
 
----
+
 
 # Running the Application (Development)
 
 You need **two terminals running at the same time**.
 
----
+
 
 ## 1. Start React (Renderer)
 
@@ -79,7 +79,7 @@ npm run dev
 
 This starts the **Vite development server** for the React frontend.
 
----
+
 
 ## 2. Start Electron
 
@@ -92,7 +92,7 @@ npm start
 
 This launches the **Electron desktop application**, which loads the React app.
 
----
+
 
 # Project Structure
 
@@ -109,7 +109,7 @@ localpdf
 └── README.md
 ```
 
----
+
 
 # Notes
 
